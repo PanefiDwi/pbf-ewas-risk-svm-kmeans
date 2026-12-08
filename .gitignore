@@ -1,0 +1,13 @@
+# Confidential e-WAS records and the expert sheet must NEVER be committed
+data/*
+!data/.gitkeep
+*.xlsx
+*.csv
+# model files and results (they can contain row-level information)
+artifacts/
+results/
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
