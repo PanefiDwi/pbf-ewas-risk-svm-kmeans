@@ -1,0 +1,634 @@
+TY  - JOUR
+AU  - Andika, Tripa
+AU  - Kurniabudi
+AU  - Sharipuddin
+DA  - 2025/10//
+DO  - https://doi.org/10.33330/jurteksi.v11i4.4140
+IS  - 4
+PY  - 2025
+SP  - 733
+EP  - 740
+TI  - COMPARISON OF K-MEANS AND K-MEDOIDS FOR DRUG DATA CLUSTERING
+T2  - Jurnal Teknologi dan Sistem Informasi
+UR  - https://jurnal.stmikroyal.ac.id/index.php/jurteksi/article/view/4140
+VL  - 11
+ER  -
+TY  - GEN
+AU  - Humas BNN
+DA  - 2026/9//
+PY  - 2026
+TI  - BNN Usulkan Ketamin Masuk Golongan Narkotika
+T2  - Badan Narkotika Nasional Republik Indonesia
+UR  - https://bnn.go.id/bnn-usulkan-ketamin-masuk-golongan-narkotika/
+ER  -
+TY  - GEN
+AU  - Kemenkes RI
+DA  - 2025/4//
+PY  - 2025
+TI  - Gerakan Indonesia Akhiri TBC
+T2  - Kementerian Kesehatan Republik Indonesia
+UR  - https://kemkes.go.id/id/indonesias-movement-to-end-tb
+ER  -
+TY  - JOUR
+AB  - BACKGROUND: Antimicrobial resistance (AMR) poses a major threat to human health around the world. Previous publications have estimated the effect of AMR on incidence, deaths, hospital length of stay, and health-care costs for specific pathogen-drug combinations in select locations. To our knowledge, this study presents the most comprehensive estimates of AMR burden to date. METHODS: We estimated deaths and disability-adjusted life-years (DALYs) attributable to and associated with bacterial AMR for 23 pathogens and 88 pathogen-drug combinations in 204 countries and territories in 2019. We obtained data from systematic literature reviews, hospital systems, surveillance systems, and other sources, covering 471 million individual records or isolates and 7585 study-location-years. We used predictive statistical modelling to produce estimates of AMR burden for all locations, including for locations with no data. Our approach can be divided into five broad components: number of deaths where infection played a role, proportion of infectious deaths attributable to a given infectious syndrome, proportion of infectious syndrome deaths attributable to a given pathogen, the percentage of a given pathogen resistant to an antibiotic of interest, and the excess risk of death or duration of an infection associated with this resistance. Using these components, we estimated disease burden based on two counterfactuals: deaths attributable to AMR (based on an alternative scenario in which all drug-resistant infections were replaced by drug-susceptible infections), and deaths associated with AMR (based on an alternative scenario in which all drug-resistant infections were replaced by no infection). We generated 95% uncertainty intervals (UIs) for final estimates as the 25th and 975th ordered values across 1000 posterior draws, and models were cross-validated for out-of-sample predictive validity. We present final estimates aggregated to the global and regional level. FINDINGS: On the basis of our predictive statistical models, there were an estimated 4.95 million (3.62-6.57) deaths associated with bacterial AMR in 2019, including 1.27 million (95% UI 0.911-1.71) deaths attributable to bacterial AMR. At the regional level, we estimated the all-age death rate attributable to resistance to be highest in western sub-Saharan Africa, at 27.3 deaths per 100 000 (20.9-35.3), and lowest in Australasia, at 6.5 deaths (4.3-9.4) per 100 000. Lower respiratory infections accounted for more than 1.5 million deaths associated with resistance in 2019, making it the most burdensome infectious syndrome. The six leading pathogens for deaths associated with resistance (Escherichia coli, followed by Staphylococcus aureus, Klebsiella pneumoniae, Streptococcus pneumoniae, Acinetobacter baumannii, and Pseudomonas aeruginosa) were responsible for 929 000 (660 000-1 270 000) deaths attributable to AMR and 3.57 million (2.62-4.78) deaths associated with AMR in 2019. One pathogen-drug combination, meticillin-resistant S aureus, caused more than 100 000 deaths attributable to AMR in 2019, while six more each caused 50 000-100 000 deaths: multidrug-resistant excluding extensively drug-resistant tuberculosis, third-generation cephalosporin-resistant E coli, carbapenem-resistant A baumannii, fluoroquinolone-resistant E coli, carbapenem-resistant K pneumoniae, and third-generation cephalosporin-resistant K pneumoniae. INTERPRETATION: To our knowledge, this study provides the first comprehensive assessment of the global burden of AMR, as well as an evaluation of the availability of data. AMR is a leading cause of death around the world, with the highest burdens in low-resource settings. Understanding the burden of AMR and the leading pathogen-drug combinations contributing to it is crucial to making informed and location-specific policy decisions, particularly about infection prevention and control programmes, access to essential antibiotics, and research and development of new vaccines and antibiotics. There are serious data gaps in many low-income settings, emphasising the need to expand microbiology laboratory capacity and data collection systems to improve our understanding of this important human health threat.
+AU  - Antimicrobial Resistance Collaborators
+DA  - 2022/2//
+DO  - https://doi.org/10.1016/s0140-6736(21)02724-0
+IS  - 10325
+PY  - 2022
+SP  - 629
+EP  - 655
+TI  - Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis
+T2  - Lancet
+VL  - 399
+ER  -
+TY  - JOUR
+AU  - Nabila, Vien Cladya
+AU  - Budhiartie, Arrie
+AU  - Ruswandi, Melia Rizki
+DA  - 2026/3//
+DO  - https://doi.org/10.56128/jkih.v6i1.877
+IS  - 1
+PY  - 2026
+SP  - 154
+EP  - 160
+TI  - Regulasi Perizinan Apotek dan Pedagang Besar Farmasi di Indonesia: Legalitas dalam Sistem Distribusi Obat 
+T2  - Locus: Jurnal Konsep Ilmu Hukum
+UR  - https://jurnal.locusmedia.id/index.php/jkih/article/view/877
+VL  - 6
+ER  -
+TY  - JOUR
+AU  - Putri, Dewi
+AU  - Mandala, Eka Praja Wiyata
+DA  - 2022/6//
+DO  - https://doi.org/10.35134/komtekinfo.v9i2.279
+IS  - 2
+PY  - 2022
+SP  - 68
+EP  - 73
+TI  - Hybrid Data Mining berdasarkan Klasterisasi Produk untuk Klasifikasi Penjualan
+T2  - Jurnal KomtekInfo
+VL  - 9
+ER  -
+TY  - JOUR
+AU  - Khumairo, Annisa
+DA  - 2026/11//
+DO  - https://doi.org/10.30591/smartcomp.v15i1.9492
+PY  - 2026
+SP  - 180
+EP  - 192
+TI  - Analisis Pengelolaan Obat Di Klinik Aizar: Untuk Pengendalian Pengeluaran Menggunakan Algoritma Support Vector Machine (SVM)
+T2  - Smart Comp :Jurnalnya Orang Pintar Komputer
+VL  - 15
+ER  -
+TY  - JOUR
+AB  - Drug management is needed to manage drug stocks. Drugs need to be managed properly, effectively, and efficiently. Through good drug management, the drugs can be obtained quickly and accurately and reduce bad possibilities such as running out of drug stock in health services such as Puskesmas, Hospitals, and others. The results of an interview with one of the employees who manage drug data at the Asri Purwakarta Hospital shows that at the hospital often have drug shortages or excess even though the drug amounts are not too many. Grouping or clusterting is one of the best options that can be used in drug management system because this cluster system can classify the most frequently used drugs and it can become a reference or knowledge based in making decisions to manage the drugs. K-means algorithm is one of the algorithms in clustering that is used in this drug classification research. K-means algorithm is used in the research because of its simplicity and efficiency so it is easy to apply in all fields, especially drug data classification. The results of this study divided the drug data into 2 clusters, the first cluster with high usage there are 6 drugs and the second cluster with low usage with 933 drugs.
+AU  - Rizki Nugroho, Muhamad
+AU  - Edo Hendrawan, Iwansyah
+DA  - 2022/1//
+DO  - https://doi.org/10.25134/nuansa.v16i1.5294
+IS  - 1
+KW  - Clustering
+KW  - Data Mining
+KW  - Drugs Data
+KW  - K-Means
+PY  - 2022
+SP  - 125
+EP  - 133
+TI  - Penerapan Algoritma K-Means Untuk Klasterisasi Data Obat Pada Rumah Sakit ASRI
+T2  - Jurnal Nuansa Informatika
+UR  - https://journal.uniku.ac.id/index.php/ilkom
+VL  - 16
+ER  -
+TY  - BOOK
+AB  - Third edition. Get the definitive handbook for manipulating, processing, cleaning, and crunching datasets in Python. Updated for Python 3.10 and pandas 1.4, the third edition of this hands-on guide is packed with practical case studies that show you how to solve a broad set of data analysis problems effectively. You'll learn the latest versions of pandas, NumPy, and Jupyter in the process. 
+AU  - McKinney, Wes.
+CY  - Sebastopol, CA, USA
+DA  - 2022/8//
+ET  - 3
+PB  - O'Reilly Media, Inc.
+PY  - 2022
+SN  - 0636920519829
+SP  - 1
+EP  - 561
+TI  - Python for data analysis : data wrangling with Pandas, NumPy, and Jupyter
+UR  - https://www.oreilly.com/catalog/errata.csp?isbn=0636920519829
+ER  -
+TY  - JOUR
+AB  - A new graphical display is proposed for partitioning techniques. Each cluster is represented by a so-called silhouette, which is based on the comparison of its tightness and separation. This silhouette shows which objects lie well within their cluster, and which ones are merely somewhere in between clusters. The entire clustering is displayed by combining the silhouettes into a single plot, allowing an appreciation of the relative quality of the clusters and an overview of the data configuration. The average silhouette width provides an evaluation of clustering validity, and might be used to select an ‘appropriate’ number of clusters.
+AU  - Rousseeuw, Peter J
+DO  - https://doi.org/10.1016/0377-0427(87)90125-7
+KW  - Graphical display
+KW  - classification
+KW  - cluster analysis
+KW  - clustering validity
+PY  - 1987
+SP  - 53
+EP  - 65
+TI  - Silhouettes: A graphical aid to the interpretation and validation of cluster analysis
+T2  - Journal of Computational and Applied Mathematics
+UR  - https://www.sciencedirect.com/science/article/pii/0377042787901257
+VL  - 20
+ER  -
+TY  - JOUR
+AB  - Rapid market changes, shorter product life cycles, and supply-chain disruptions have increased the complexity of inventory management and demand forecasting. This review examines how machine learning techniques and trend analysis improve forecasting accuracy, reduce uncertainty, and support intelligent inventory decision-making. From an initial pool of 116,377 studies, 78 papers were systematically selected for detailed analysis. The review covers supervised, unsupervised, reinforcement learning, deep learning, hybrid forecasting approaches, and emerging quantum machine learning techniques. Models such as Random Forest, XGBoost, LSTM, and Temporal Convolutional Networks are widely used for demand forecasting and inventory optimization, while reinforcement-learning methods support adaptive inventory control. The study also highlights recent advances in explainable AI, resilience-aware optimization, and sustainability-focused inventory systems, while discussing challenges related to data sparsity, explainability, and governance.
+AU  - Hossain, Md. Sakhawat
+AU  - Haque, Md. Sadman
+AU  - Razzaque, Zobaer Ibn
+AU  - Rahman, Md. Mostafizur
+AU  - Mousum, Md. Mosaddik Mashrafi
+AU  - Robin, Robiul Awoul
+AU  - Noor, Jannatun
+AU  - Huda, Mohammad Nurul
+DO  - https://doi.org/10.1007/s10462-026-11723-2
+PY  - 2026
+TI  - Leveraging machine learning in balancing inventories and analyzing market trends: a comprehensive systematic review
+T2  - Artificial Intelligence Review
+UR  - https://doi.org/10.1007/s10462-026-11723-2
+ER  -
+TY  - JOUR
+AB  - Background and motivation: Drug shortages disrupt patient care and hospital operations, while public records lack inventory and procurement data. Problem statement: This study separately evaluates whether U.S. Food and Drug Administration (FDA) shortage histories can rank 90-day recurrence risk and how a status-derived risk proxy changes inventory-policy trade-offs in a synthetic simulator; it does not imply autonomous procurement. Methodology: The analysis used 1688 FDA records. Snapshot classification served only as a diagnostic. The main empirical task used a 90-day recurrence panel with historical-only features, temporal splits, leakage controls, group holdouts, and machine-learning models. Aggregate counts were compared with naive, rolling-mean, exponential-smoothing, and autoregressive integrated moving average (ARIMA) baselines. Separately, tabular Q-learning was evaluated in a disclosed synthetic inventory environment against economic order quantity (EOQ), min-max, safety-stock, threshold, and human-rule policies using stress tests, sensitivity analysis, effect sizes, and governance proxies. Findings: With 15 positive test windows, gradient boosting achieved receiver-operating-characteristic area under the curve (ROC-AUC) 0.831, precision-recall area under the curve (PR-AUC) 0.0465, and recall 0.667; logistic regression captured 40% of positives in the highest-risk 10% of observations. In simulation, Q-learning yielded a stockout rate of 0.160 versus 0.163 for min-max, with higher cost and more emergency orders. The threshold policy produced the lowest stockout rate (0.048) and greatest intervention burden. Implications: Public FDA histories are more defensible for rare-event risk ranking than high-precision prediction. Policy and governance results remain simulation-derived until validated with hospital data and qualified users.
+AU  - Khan, Md Raisul Islam
+AU  - Al Mamun, Abdullah
+AU  - Tahsin, Muhtasib Sarker
+DO  - https://doi.org/10.1007/s44163-026-02144-9
+IS  - 1
+PY  - 2026
+SP  - 1080
+EP  - 1080
+TI  - Human-in-the-loop artificial intelligence for drug-shortage recurrence-risk ranking and synthetic inventory-policy simulation using U.S. Food and Drug Administration Data
+T2  - Discover Artificial Intelligence
+UR  - https://doi.org/10.1007/s44163-026-02144-9
+VL  - 6
+ER  -
+TY  - JOUR
+AB  - The Chilean public health system serves 74% of the country’s population, and 19% of medical appointments are missed on average because of no-shows. The national goal is 15%, which coincides with the average no-show rate reported in the private healthcare system. Our case study, Doctor Luis Calvo Mackenna Hospital, is a public high-complexity pediatric hospital and teaching center in Santiago, Chile. Historically, it has had high no-show rates, up to 29% in certain medical specialties. Using machine learning algorithms to predict no-shows of pediatric patients in terms of demographic, social, and historical variables. To propose and evaluate metrics to assess these models, accounting for the cost-effective impact of possible intervention strategies to reduce no-shows. We analyze the relationship between a no-show and demographic, social, and historical variables, between 2015 and 2018, through the following traditional machine learning algorithms: Random Forest, Logistic Regression, Support Vector Machines, AdaBoost and algorithms to alleviate the problem of class imbalance, such as RUS Boost, Balanced Random Forest, Balanced Bagging and Easy Ensemble. These class imbalances arise from the relatively low number of no-shows to the total number of appointments. Instead of the default thresholds used by each method, we computed alternative ones via the minimization of a weighted average of type I and II errors based on cost-effectiveness criteria. 20.4% of the 395,963 appointments considered presented no-shows, with ophthalmology showing the highest rate among specialties at 29.1%. Patients in the most deprived socioeconomic group according to their insurance type and commune of residence and those in their second infancy had the highest no-show rate. The history of non-attendance is strongly related to future no-shows. An 8-week experimental design measured a decrease in no-shows of 10.3 percentage points when using our reminder strategy compared to a control group. Among the variables analyzed, those related to patients’ historical behavior, the reservation delay from the creation of the appointment, and variables that can be associated with the most disadvantaged socioeconomic group, are the most relevant to predict a no-show. Moreover, the introduction of new cost-effective metrics significantly impacts the validity of our prediction models. Using a prototype to call patients with the highest risk of no-shows resulted in a noticeable decrease in the overall no-show rate.
+AU  - Dunstan, J
+AU  - Villena, F
+AU  - Hoyos, J P
+AU  - Riquelme, V
+AU  - Royer, M
+AU  - Ramírez, H
+AU  - Peypouquet, J
+DO  - https://doi.org/10.1007/s10729-022-09626-z
+IS  - 2
+PY  - 2023
+SP  - 313
+EP  - 329
+TI  - Predicting no-show appointments in a pediatric hospital in Chile using machine learning
+T2  - Health Care Management Science
+UR  - https://doi.org/10.1007/s10729-022-09626-z
+VL  - 26
+ER  -
+TY  - JOUR
+AB  - Background: Healthcare inventory management is critical for ensuring timely access to supplies and reducing stockouts. As supply chains grow more complex, algorithms, AI, and analytics techniques have emerged as tools for forecasting, tracking, classification, and procurement. Yet empirical validation across diverse contexts remains inadequate, and existing reviews treat these approaches as separate streams rather than an integrated system. Methods: To evaluate these capabilities, a systematic review of 64 peer-reviewed articles published between 2011 and 2025 was conducted using a descriptive and content analysis approach on the use of Triple A (Analytics, AI, and Algorithms) techniques in inventory frameworks across various healthcare contexts, such as hospitals, pharmaceutical supply chains, and humanitarian supply chains. Results: Integrating multiple Triple A approaches consistently outperforms single-method strategies, particularly with RFID and IoT tools. Key findings often overlooked are: emergency procurement and classification, which remain neglected despite the highest patient safety stakes, and key procurement drivers—organizational conditions, supplier reliability, and team capacity. Data quality, interoperability, and cybersecurity further constrain generalizability. Conclusions: Bridging these gaps requires integrated Triple A approaches rather than single methods. Phased implementation, cloud-based platforms, and privacy-by-design offer practical pathways for building resilience under real-world constraints.
+AU  - Johnson, Laquanda Leaven
+AU  - Ebakivie, Oghenetejiri
+DO  - https://doi.org/10.3390/logistics10050103
+IS  - 5
+PY  - 2026
+TI  - Triple A: How Analytics, AI, and Algorithms Are Improving Inventory Management in Healthcare
+T2  - Logistics
+UR  - https://www.mdpi.com/2305-6290/10/5/103
+VL  - 10
+ER  -
+TY  - JOUR
+AB  - The ultimate goal of healthcare systems is to offer care and the right treatment to patients. To achieve it, Pharmaceutical Supply Chain (PSC) in the healthcare system needs to be effective and efficient. This study aims to investigate the role of inventory level control and demand forecasting on PSC performance of hospital pharmacies. Data was collected from 171 respondents working in private hospitals in Bahrain using a survey questionnaire and was analyzed using a structural equation modeling approach. The study found a significant positive relationship between inventory level Control and PSC performance. Similarly, the relationship between demand forecasting and PSC performance was positive and significant. This research has implications for practice, including assisting hospital pharmacies to find the best practices to manage the pharmaceutical inventory and understanding the impact of inventory control and demand forecasting in PSC performance to ensure zero stockouts and withstand fluctuations in demand and supply. The results of the study can prove to be beneficial to hospitals and healthcare providers in establishing an appropriate PSC system and making better decisions in medicine supply.
+AU  - George,  Shaju
+AU  - Elrashid,  Safaa
+DA  - 2023/1//
+DO  - https://doi.org/10.1177/21582440221149717
+IS  - 1
+PB  - SAGE Publications
+PY  - 2023
+SP  - 21582440221149717
+EP  - 21582440221149717
+TI  - Inventory Management and Pharmaceutical Supply Chain Performance of Hospital Pharmacies in Bahrain: A Structural Equation Modeling Approach
+T2  - Sage Open
+UR  - https://doi.org/10.1177/21582440221149717
+VL  - 13
+ER  -
+TY  - JOUR
+AB  - Instalasi Farmasi memiliki peran penting terhadap pelayanan kesehatan di sebuah fasilitas kesehatan. Farmasi bertanggung jawab atas pengelolaan, pengadaan, penyimpanan, distribusi, dan penggunaan persediaan obat. Persediaan obat merupakan bagian penting dalam memastikan ketersediaan, aksesibilitas, dan penggunaan obat yang efektif serta aman bagi pasien. Tujuan penelitian ini untuk melakukan klasterisasi data obat yang berguna untuk meningkatkan efisiensi proses manajemen persediaan obat, sehingga dapat menghindari kelebihan atau kekurangan yang dapat mengganggu kelancaran layanan pemberian obat dan mencegah terjadinya kerugian penjualan obat. Pengelompokan data dilakukan dengan memanfaatkan data Persedian Obat dari data masa lalu yaitu data transaksi pembelian dan penjualan dengan memanfaatkan teori Data Mining dengan menggunakan metode Clustering yaitu K-Means. Dataset pada penelitian ini sebanyak 1.389 dengan 6 variabel. Sebelum dilakukan klasterisasi dilakukan proses optimasi jumlah klaster dengan dua metode yaitu Metode Elbow dan Metode Gap Statistik. Hasil kedua metode tersebut menunjukkan nilai optimasi k klaster k = 3. Hasil klasteriasi yaitu Klaster 1 sebanyak 41 data obat yang menunjukkan golongan obat Generik. Klaster 2 sebanyak 116 data obat yang menunjukkan obat Paten. Kedua klaster tersebut menunjukkan tingkat penjualan yang kurang cepat (slow moving). Sedangkan pada Klaster 3 sebanyak 1.232 data obat yang menunjukkan gabungan dari golongan obat generik dan paten yang memiliki tingkat penjualan yang cukup cepat (fast moving).
+AU  - Supriyanto, Heri
+AU  - Hafidz, Mohammad Al
+AU  - Puspitaningrum, Ari Cahaya
+AU  - Firmansyah, Rayhan Abdillah Putra
+AU  - Zuhdi, Rafi
+DA  - 2024/9//
+DO  - https://doi.org/10.34148/teknika.v13i3.987
+IS  - 3
+KW  - Clustering
+KW  - Data Mining
+KW  - K-Means
+KW  - Persedian Obat
+PY  - 2024
+SP  - 361
+EP  - 369
+TI  - Klasterisasi Data Obat Farmasi Berdasarkan Jumlah Persediaan Dengan Menggunakan Metode K-Means
+T2  - Teknika
+UR  - https://doi.org/10.34148/teknika.v13i3.987
+VL  - 13
+ER  -
+TY  - BOOK
+AB  - 4th edition. "This book provides the theories and methods for processing data or information used in various applications. Specifically, it explains data mining and the tools used in discovering knowledge from collected data, known as KDD. The book focuses on the feasibility, usefulness, effectiveness and scalability of techniques of large datasets. After describing data mining, the authors explain the methods of knowing, preprocessing, processing and warehousing data. They then present information about data warehouses, online analytical processing (OLAP), and data cube technology. Then, the methods involved in mining frequent patterns, associations, and correlations for large data sets are described. The book details the methods for data classification and introduces the concepts and methods for data clustering. The remaining chapters discuss the outlier detection and the trends, applications, and research frontiers in data mining. Users from computer science students, application developers, business professionals, and researchers who seek information on data mining will find this resource very helpful.". Front Cover Data Mining 1 Introduction 2 Data, measurements, and data preprocessing 3 Data warehousing and online analytical processing 4 Pattern mining: basic concepts and methods 5 Pattern mining: advanced methods 6 Classification: basic concepts and methods 7 Classification: advanced methods 8 Cluster analysis: basic concepts and methods 9 Cluster analysis: advanced methods 10 Deep learning 11 Outlier detection 12 Data mining trends and research frontiers A Mathematical background Back Cover
+AU  - Han, Jiawei.
+DA  - 2022/10//
+ET  - 4
+PB  - Elsevier
+PY  - 2022
+SN  - 9780128117613
+SP  - 752
+EP  - 752
+TI  - Data Mining Concepts and Techniques
+UR  - https://www.educate.elsevier.com/book/details/9780128117606
+ER  -
+TY  - GEN
+AU  - Farmacare CX
+DA  - 2025/12//
+PY  - 2025
+TI  - e-Was dan e-Report PBF: Panduan Lengkap Pelaporan Wajib untuk Pedagang Besar Farmasi (PBF)
+T2  - Farmacare.id
+UR  - https://www.farmacare.id/ewas-dan-e-report-pbf-panduan-lengkap-pelaporan-wajib-untuk-pedagang-besar-farmasi-pbf
+ER  -
+TY  - JOUR
+AU  - Aryani, Fina
+AU  - Destiani, Dika P
+AU  - Satibi, Satibi
+AU  - Harsanto, Budi
+AU  - Pradipta, Ivan S
+DA  - 2026/12//
+DO  - https://doi.org/10.1080/20523211.2026.2659077
+IS  - 1
+PB  - Taylor & Francis
+PY  - 2026
+SP  - 2659077
+EP  - 2659077
+TI  - Determinants, Models, performances, and strategies of supply chain to address medicine stockouts in primary health care: a scoping review
+T2  - Journal of Pharmaceutical Policy and Practice
+UR  - https://doi.org/10.1080/20523211.2026.2659077
+VL  - 19
+ER  -
+TY  - JOUR
+AU  - Alfaouri, Mustafa
+AU  - Jaaron, Ayham A M
+AU  - Igudia, Eghosa
+DA  - 2025/10//
+DO  - https://doi.org/10.1080/15228916.2025.2532943
+IS  - 4
+PB  - Routledge
+PY  - 2025
+SP  - 798
+EP  - 841
+TI  - Pharmaceutical Supply Chain Management Challenges in Developing Countries: A Systematic Literature Review
+T2  - Journal of African Business
+UR  - https://doi.org/10.1080/15228916.2025.2532943
+VL  - 26
+ER  -
+TY  - JOUR
+AB  - ABSTRACT Aims This paper discusses data errors and offers guidance on data cleaning techniques, with a particular focus on handling missing values and outliers in quantitative datasets. Design and Methods Methodological discussion. Results This paper provides an overview of various techniques for identifying and addressing data anomalies, which can arise from incomplete, noisy, and inconsistent data. These anomalies can significantly affect data quality, leading to biased model parameter estimates and evidence-based decisions. Data cleaning, particularly the appropriate handling of missing values and outliers, is essential to improving data quality before analysis. Data cleaning includes screening for anomalies, diagnosing errors, and applying appropriate corrective measures. Conclusion Proper handling of missing values and the identification and correction of outliers are crucial aspects of data cleaning in ensuring data quality and the reliability of statistical analyses. Effective data cleaning enhances the validity and accuracy of research findings for evidence-based decision making that leads to optimal patient outcomes. Implications for the Profession The quality of study results depends on how a dataset and its complexities are processed or handled before the analysis. Nursing researchers must use a framework to identify and address important data anomalies and produce reliable results. Impact This paper describes data cleaning, often overlooked during the data mining process, as a crucial step before conducting data analysis. By addressing missing values and outliers, identifying and fixing data anomalies, and enhancing data quality prior to analysis, data cleaning techniques can produce precise research findings for evidence-based decision making. Reporting Method In this methodological paper, no new data were generated. Patient or Public Contribution No patient or public contribution.
+AU  - Sharifnia, Amir Masoud
+AU  - Kpormegbey, Daniel Edem
+AU  - Thapa, Deependra Kaji
+AU  - Cleary, Michelle
+DA  - 2026/1//
+DO  - https://doi.org/10.1111/jan.16908
+IS  - 1
+KW  - data cleaning
+KW  - data preparation
+KW  - inconsistent values
+KW  - missing values
+KW  - outliers
+KW  - quantitative research
+PB  - John Wiley & Sons, Ltd
+PY  - 2026
+SP  - 970
+EP  - 975
+TI  - A Primer of Data Cleaning in Quantitative Research: Handling Missing Values and Outliers
+T2  - Journal of Advanced Nursing
+UR  - https://doi.org/10.1111/jan.16908
+VL  - 82
+ER  -
+TY  - RPRT
+AU  - World Health Organization
+DA  - 2021/10//
+PY  - 2021
+SP  - 137
+EP  - 159
+TI  - TRS 1033 - Annex 4: WHO Guideline on data integrity
+UR  - https://www.who.int/publications/m/item/annex-4-trs-1033
+ER  -
+TY  - GEN
+AU  - BPOM RI
+DA  - 2025/7//
+PB  - peraturan.bpk.go.id
+PY  - 2025
+TI  - Peraturan Badan Pengawas Obat dan Makanan Nomor 19 Tahun 2025 tentang Perubahan atas Peraturan Badan Pengawas Obat dan Makanan Nomor 9 Tahun 2024 tentang Pedoman Tindak Lanjut Hasil Pengawasan Obat, Bahan Obat, Narkotika, Psikotropika, Prekursor, dan Zat Adiktif
+UR  - https://peraturan.bpk.go.id/Details/326087/peraturan-bpom-no-19-tahun-2025
+ER  -
+TY  - BOOK
+AU  - Géron, Aurélien.
+CY  - Sebastopol, CA 95472
+DA  - 2022/10//
+ET  - 3
+PB  - O'Reilly Media, Inc.
+PY  - 2022
+SN  - 0636920652915
+SP  - 1
+EP  - 864
+TI  - Hands-on machine learning with Scikit-Learn, Keras, and TensorFlow : concepts, tools, and techniques to build intelligent systems
+UR  - https://www.oreilly.com/catalog/errata.csp?isbn=0636920652915
+ER  -
+TY  - JOUR
+AU  - Saeed, Gul
+AU  - Kohler, Jillian
+AU  - Cuomo, Raphael
+AU  - Mackey, Tim
+DA  - 2022/6//
+DO  - 10.1080/14740338.2022.2091543
+PY  - 2022
+TI  - A systematic review of digital technology and innovation and its potential to address anti-corruption, transparency, and accountability in the pharmaceutical supply chain
+T2  - Expert Opinion on Drug Safety
+VL  - 21
+ER  -
+TY  - JOUR
+AU  - Hupman, Andrea
+AU  - Zhang, Juan
+AU  - Li, Haitao
+DA  - 2024/8//
+DO  - https://doi.org/10.1111/risa.17453
+PY  - 2024
+SP  - 2797
+EP  - 2811
+TI  - Predicting pharmaceutical supply chain disruptions before and during the COVID‐19 pandemic
+T2  - Risk Analysis
+VL  - 44
+ER  -
+TY  - GEN
+AU  - BPOM RI
+DA  - 2025/7//
+PB  - peraturan.bpk.go.id
+PY  - 2025
+TI  - Peraturan Badan Pengawas Obat dan Makanan Nomor 20 Tahun 2025 tentang Standar Cara Distribusi Obat yang Baik
+UR  - https://peraturan.bpk.go.id/Details/326278/peraturan-bpom-no-20-tahun-2025
+ER  -
+TY  - GEN
+AU  - BPOM RI
+DA  - 2022/1//
+PY  - 2022
+TI  - Peraturan Badan Pengawas Obat dan Makanan Nomor 2 Tahun 2022 tentang Pelaporan Kegiatan Industri Farmasi dan Pedagang Besar Farmasi
+UR  - https://peraturan.bpk.go.id/Details/223957/peraturan-bpom-no-2-tahun-2022
+ER  -
+TY  - JOUR
+AB  - Production lines in pharmaceutical manufacturing generate numerous heterogeneous data sets from various embedded systems which control the multiple processes of medicine production. Such data sets should arguably ensure end-to-end traceability and data integrity in order to release a medicine batch, which is uniquely identified and tracked by its batch number/code. Consequently, auditable computerised systems are crucial on pharmaceutical production lines, since the industry is becoming increasingly regulated for product quality and patient health purposes. This paper describes the EU-funded SPuMoNI project, which aims to ensure the quality of large amounts of data produced by computerised production systems in representative pharmaceutical environments. Our initial results include significant progress in: (i) end-to-end verification taking advantage of blockchain properties and smart contracts to ensure data authenticity, transparency, and immutability; (ii) data quality assessment models to identify data behavioural patterns that can violate industry practices and/or international regulations; and (iii) intelligent agents to collect and manipulate data as well as perform smart decisions. By analysing multiple sensors in medicine production lines, manufacturing work centres, and quality control laboratories, our approach has been initially evaluated using representative industry-grade pharmaceutical manufacturing data sets generated at an IT environment with regulated processes inspected by regulatory and government agencies.
+AU  - Leal, Fátima
+AU  - Chis, Adriana E
+AU  - Caton, Simon
+AU  - González–Vélez, Horacio
+AU  - García–Gómez, Juan M
+AU  - Durá, Marta
+AU  - Sánchez–García, Angel
+AU  - Sáez, Carlos
+AU  - Karageorgos, Anthony
+AU  - Gerogiannis, Vassilis C
+AU  - Xenakis, Apostolos
+AU  - Lallas, Efthymios
+AU  - Ntounas, Theodoros
+AU  - Vasileiou, Eleni
+AU  - Mountzouris, Georgios
+AU  - Otti, Barbara
+AU  - Pucci, Penelope
+AU  - Papini, Rossano
+AU  - Cerrai, David
+AU  - Mier, Mariola
+DA  - 2021/1//
+DO  - https://doi.org/10.1016/j.bdr.2020.100172
+IS  - 100172
+KW  - ALCOA
+KW  - Blockchain
+KW  - Data anaytics
+KW  - Data quality
+KW  - Intelligent agents
+KW  - Smart contracts
+PY  - 2021
+SP  - 1
+EP  - 1
+TI  - Smart Pharmaceutical Manufacturing: Ensuring End-to-End Traceability and Data Integrity in Medicine Production
+T2  - Big Data Research
+UR  - https://www.sciencedirect.com/science/article/pii/S221457962030040X
+VL  - 24
+ER  -
+TY  - JOUR
+AB  - Introduction
+Cohen’s kappa is often used to quantify the agreement between two pathologists. Nevertheless, a high prevalence of the feature of interest can lead to seemingly paradoxical results, such as low Cohen’s kappa values despite high “observed agreement.” Here, we investigate Cohen’s kappa using data from histologic subtyping assessment of lung adenocarcinomas and introduce alternative measures that can overcome this “kappa paradox.”
+Methods
+A total of 50 frozen sections from stage I lung adenocarcinomas less than or equal to 3 cm in size were independently reviewed by two pathologists to determine the absence or presence of five histologic patterns (lepidic, papillary, acinar, micropapillary, solid). For each pattern, observed agreement (proportion of cases with concordant “absent” or “present” ratings) and Cohen’s kappa were calculated, along with Gwet’s AC1.
+Results
+The prevalence of any amount of the histologic patterns ranged from 42% (solid) to 97% (acinar). On the basis of Cohen’s kappa, there was substantial agreement for four of the five patterns (lepidic, 0.65; papillary, 0.67; micropapillary, 0.64; solid, 0.61). Acinar had the lowest Cohen’s kappa (0.43, moderate agreement), despite having the highest observed agreement (88%). In contrast, Gwet’s AC1 values were close to or higher than Cohen’s kappa across patterns (lepidic, 0.64; papillary, 0.69; micropapillary, 0.71; solid, 0.73; acinar, 0.85). The proportion of positive versus negative agreement was 93% versus 50% for acinar.
+Conclusions
+Given the dependence of Cohen’s kappa on feature prevalence, interrater agreement studies should include complementary indices such as Gwet’s AC1 and proportions of specific agreement, especially in settings with a high prevalence of the feature of interest.
+AU  - Tan, Kay See
+AU  - Yeh, Yi-Chen
+AU  - Adusumilli, Prasad S
+AU  - Travis, William D
+DA  - 2023/12//
+DO  - https://doi.org/10.1016/j.jtocrr.2023.100618
+IS  - 1
+KW  - Diagnostic accuracy
+KW  - Interobserver coefficient
+KW  - Performance metrics
+KW  - Predominant histologic subtypes
+KW  - Reproducibility
+KW  - Sensitivity and specificity
+PY  - 2023
+SP  - 100618
+EP  - 100618
+TI  - Quantifying Interrater Agreement and Reliability Between Thoracic Pathologists: Paradoxical Behavior of Cohen’s Kappa in the Presence of a High Prevalence of the Histopathologic Feature in Lung Cancer
+T2  - JTO Clinical and Research Reports
+UR  - https://www.sciencedirect.com/science/article/pii/S2666364323001613
+VL  - 5
+ER  -
+TY  - JOUR
+AU  - Cohen,  Jacob
+DA  - 1960/4//
+DO  - https://doi.org/10.1177/001316446002000104
+IS  - 1
+PB  - SAGE Publications Inc
+PY  - 1960
+SP  - 37
+EP  - 46
+TI  - A Coefficient of Agreement for Nominal Scales
+T2  - Educational and Psychological Measurement
+UR  - https://doi.org/10.1177/001316446002000104
+VL  - 20
+ER  -
+TY  - JOUR
+AB  - An extensive backlog of pending regulatory decisions is one of the major historical challenges that the South African Health Products Regulatory Authority (SAHPRA) inherited from the Medicine Control Council (MCC). Revising and implementing new regulatory pathways is one of the strategic mechanisms that SAHPRA employs to circumvent this problem.
+AU  - Moeti, Lerato
+AU  - Litedu, Madira
+AU  - Joubert, Jacques
+DO  - 10.1007/s40290-022-00452-w
+IS  - 1
+PY  - 2023
+SP  - 71
+EP  - 91
+TI  - The Implementation of a Risk-Based Assessment Approach by the South African Health Products Regulatory Authority (SAHPRA)
+T2  - Pharmaceutical Medicine
+UR  - https://doi.org/10.1007/s40290-022-00452-w
+VL  - 37
+ER  -
+TY  - JOUR
+AB  - Abstract Invasive nonnative plant pests can cause extensive environmental and economic damage and are very difficult to eradicate once established. Phytosanitary inspections that aim to prevent biological invasions by limiting movement of nonnative plant pests across borders are a critical component of the biosecurity continuum. Inspections can also provide valuable information about when and where plant pests are crossing national boundaries. However, only a limited portion of the massive volume of goods imported daily can be inspected, necessitating a highly targeted, risk-based strategy. Furthermore, since inspections must prioritize detection and efficiency, their outcomes generally cannot be used to make inferences about risk for cargo pathways as a whole. Phytosanitary agencies need better tools for quantifying pests going undetected and designing risk-based inspection strategies appropriate for changing operational conditions. In this research, we present PoPS (Pest or Pathogen Spread) Border, an open-source consignment inspection simulator for measuring inspection outcomes under various cargo contamination scenarios to support recommendations for inspection protocols and estimate pest slippage rates. We used the tool to estimate contamination rates of historical interception data, quantify tradeoffs in effectiveness and workload for inspection strategies, and identify vulnerabilities in sampling protocols as changes in cargo configurations and contamination occur. These use cases demonstrate how this simulation approach permits testing inspection strategies and measuring quantities that would otherwise be impossible in a field-based setting. This work represents the first steps toward a decision support tool for creating dynamic inspection protocols that respond to changes in available resources, workload, and commerce trends.
+AU  - Montgomery, Kellyn
+AU  - Petras, Vaclav
+AU  - Takeuchi, Yu
+AU  - Katsar, Catherine S
+DA  - 2023/4//
+DO  - https://doi.org/10.1111/risa.13943
+IS  - 4
+KW  - biological invasions
+KW  - phytosanitary inspections
+KW  - simulation
+PB  - John Wiley & Sons, Ltd
+PY  - 2023
+SP  - 709
+EP  - 723
+TI  - Contaminated consignment simulation to support risk-based inspection design
+T2  - Risk Analysis
+UR  - https://doi.org/10.1111/risa.13943
+VL  - 43
+ER  -
+TY  - JOUR
+AB  - Insurance fraud is ranked second in the list of expensive crimes in the United States, with healthcare fraud being the second highest amongst all insurance fraud. Contrary to the popular belief, insurance fraud is not a victimless crime. The cost of crime is passed onto law-abiding citizens in the form of increased premiums or serious harm or danger to beneficiaries. To combat this kind of societal threat, there is an intense need for healthcare fraud detection systems to evolve. Some common roadblocks in implementing digital advancements (as seen in other domains) to healthcare are the complexity, heterogeneity of the data systems, and varied health program models across the United States. In other words, data are not stored in a centralized manner due to the sensitive domain nature, thus making it difficult to implement a robust real-world fraud-detection system. At the same time, in addition to the complexity of the varied systems involved, there is also the need to meet certain standards before a fraud actor can be prosecuted in a litigation setting. Thus, there is a human aspect to the fraud detection process flow in the real-world. In this article, a novel framework was outlined that converts diverse prescription claims (both fee-for-service and managed care) into a set of input variables/features suitable for implementation of an advanced statistical modeling fraud framework. This article thus aims to contribute to the existing literature by describing a process to transform prescription claims data to secondary features specific to provider fraud detection. The core idea was to focus on three main aspects of fraud (business heuristics on claims, provider-to-prescriber relations, and provider’s client populations) to design the input features. A systematic method was proposed to extract features that have the potential to detect billing or behavioral outliers among pharmacy providers using information extracted from a secondary database (outpatient prescriptions). The application of a commonly used dimensionality reduction method, the Principal Component Analysis (PCA), was evaluated. PCA evaluates and reduces the extensive feature subspace to only those that captures the most variance in the data. To evaluate the features extracted from this framework, the application of the engineered features and the principal components to out-of-the-box logistic regression and Random Forest algorithms were considered to identify potential fraud. The engineered features when tested in different experimental settings with a logistic regression model had the highest area under the Receiver Operating Characteristic (ROC) curve of 0.76 and a weighted F score of 0.85 while a random forest model had the highest area under curve of 0.74 and a weighted F score of 0.88.
+AU  - Kumaraswamy, Nishamathi
+AU  - Markey, Mia K
+AU  - Barner, Jamie C
+AU  - Rascati, Karen
+DO  - https://doi.org/10.1016/j.eswa.2022.118433
+KW  - Class imbalance
+KW  - Fraud detection
+KW  - Machine learning
+KW  - Medicaid
+KW  - Statistical models
+PY  - 2022
+SP  - 118433
+EP  - 118433
+TI  - Feature engineering to detect fraud using healthcare claims data
+T2  - Expert Systems with Applications
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417422015330
+VL  - 210
+ER  -
+TY  - JOUR
+AB  - Fraud is an aggravating problem in the health insurance system, causing a substantial increase in the cost of medical services. Many models have been developed using data mining or machine learning techniques to lessen the impact of fraud on healthcare system. However, achieving good accuracy is still challenging as the claims data is multivariate with multiple class overlappings. In this paper, we propose a novel approach of unsupervised multivariate analysis for healthcare claims submitted by the providers. Our proposed model analyzes multivariate categorical data and continuous data in two stages to observe providers’ behaviors. The first stage constructs Weighted MultiTree (WMT) for categorical data to analyze similarity among provider profiles, the relation among profiles, and rendered services to identify false services. The second stage detects false claims by developing a univariate fraud detection model using different Density Based Clustering (DBC) techniques on continuous data of claims such as service counts and service charges. The performance of our proposed WMTDBC is measured by conducting experiments on the claims within various medical specialties or provider types of CMS part B program. Our empirical results evidence that the detection performance is enhanced with our WMTDBC approach when compared with the state-of-the-art models.
+AU  - Settipalli, Lavanya
+AU  - Gangadharan, G R
+DO  - https://doi.org/10.1016/j.eswa.2022.119259
+KW  - Density based clustering
+KW  - Healthcare fraud detection
+KW  - Multivariate analysis
+KW  - Weighted MultiTree
+PY  - 2023
+SP  - 119259
+EP  - 119259
+TI  - WMTDBC: An unsupervised multivariate analysis model for fraud detection in health insurance claims
+T2  - Expert Systems with Applications
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417422022771
+VL  - 215
+ER  -
+TY  - JOUR
+AB  - With the rise of technology and the continued economic growth evident in modern society, acts of fraud have become much more prevalent in the financial industry, costing institutions and consumers hundreds of billions of dollars annually. Fraudsters are continuously evolving their approaches to exploit the vulnerabilities of the current prevention measures in place, many of whom are targeting the financial sector. These crimes include credit card fraud, healthcare and automobile insurance fraud, money laundering, securities and commodities fraud and insider trading. On their own, fraud prevention systems do not provide adequate security against these criminal acts. As such, the need for fraud detection systems to detect fraudulent acts after they have already been committed and the potential cost savings of doing so is more evident than ever. Anomaly detection techniques have been intensively studied for this purpose by researchers over the last couple of decades, many of which employed statistical, artificial intelligence and machine learning models. Supervised learning algorithms have been the most popular types of models studied in research up until recently. However, supervised learning models are associated with many challenges that have been and can be addressed by semi-supervised and unsupervised learning models proposed in recently published literature. This survey aims to investigate and present a thorough review of the most popular and effective anomaly detection techniques applied to detect financial fraud, with a focus on highlighting the recent advancements in the areas of semi-supervised and unsupervised learning.
+AU  - Hilal, Waleed
+AU  - Gadsden, S Andrew
+AU  - Yawney, John
+DO  - https://doi.org/10.1016/j.eswa.2021.116429
+KW  - Anomaly detection
+KW  - Credit card fraud
+KW  - Deep learning
+KW  - Financial fraud
+KW  - Insider trading
+KW  - Insurance fraud
+KW  - Machine learning
+KW  - Money laundering
+KW  - Outlier
+KW  - Outlier detection
+KW  - Securities and commodities fraud
+KW  - — Anomaly
+PY  - 2022
+SP  - 116429
+EP  - 116429
+TI  - Financial Fraud: A Review of Anomaly Detection Techniques and Recent Advances
+T2  - Expert Systems with Applications
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417421017164
+VL  - 193
+ER  -
+TY  - JOUR
+AB  - <p>Every work environment contains different types of risks and interactions between risks. Therefore, the method to be used when making a risk assessment is very important. When determining which risk assessment method (RAM) to use, there are many factors such as the types of risks in the work environment, the interactions of these risks with each other, and their distance from the employees. Although there are many RAMs available, there is no RAM that will suit all workplaces and which method to choose is the biggest question. There is no internationally accepted scale or trend on this subject. In the study, 26 sectors, 10 different RAMs and 10 criteria were determined. A hybrid approach has been designed to determine the most suitable RAMs for sectors by using k-means clustering and support vector machine (SVM) classification algorithms, which are machine learning (ML) algorithms. First, the data set was divided into subsets with the k-means algorithm. Then, the SVM algorithm was run on all subsets with different characteristics. Finally, the results of all subsets were combined to obtain the result of the entire dataset. Thus, instead of the threshold value determined for a single and large cluster affecting the entire cluster and being made mandatory for all of them, a flexible structure was created by determining separate threshold values for each sub-cluster according to their characteristics. In this way, machine support was provided by selecting the most suitable RAMs for the sectors and eliminating the administrative and software problems in the selection phase from the manpower. The first comparison result of the proposed method was found to be the hybrid method: 96.63%, k-means: 90.63 and SVM: 94.68%. In the second comparison made with five different ML algorithms, the results of the artificial neural networks (ANN): 87.44%, naive bayes (NB): 91.29%, decision trees (DT): 89.25%, random forest (RF): 81.23% and k-nearest neighbours (KNN): 85.43% were found.</p>
+AU  - Topaloglu, Fatih
+DA  - 2024/7//
+DO  - 10.7717/peerj-cs.2198
+PY  - 2024
+SP  - e2198
+EP  - e2198
+TI  - A hybrid approach based on k-means and SVM algorithms in selection of appropriate risk assessment methods for sectors
+T2  - PeerJ Computer Science
+VL  - 10
+ER  -
+TY  - JOUR
+AB  - Today’s internet data primarily consists of streamed data from various applications like sensor networks, banking data and telecommunication data networks. A new field of study, data stream mining has been gaining popularity to study streamed data behavior. Detection of anomalies in the network traffic also finds its applicability in this context. However traditional machine learning algorithms suffer in providing consistent high accuracy values and give high false alarms. This is due to the presence of concept drift in the captured data streams. Concept drift describes unknown changes in the characteristics of network data over time. Therefore, to handle presence concept drift new methodologies and techniques for drift detection, understanding and adaptation are required. In this paper, we have proposed two techniques, an Error Rate Based Concept Drift Detection and Data Distribution Based Concept Drift Detection and studied their impact. Furthermore, sliding window based data capturing and drift analyzing combined with K-Means Clustering has been used for reducing data size and upgrading training dataset. We have used the Support Vector Machine (SVM) classifier for anomaly detection and retraining of the model has been initiated based on statistical tests. The experiments have been performed on three datasets, namely, generated Testbed Dataset, NSL-KDD and CIDDS-2017. Detection accuracy, KL-Divergence and Kappa Statistics have been used to study the severity of the concept drift in the datasets. After applying the proposed approach, the SVM has been shown to have a better classification accuracy of 93.52%, 99.80% and 91.33% respectively. We achieved a precision rate of 91.84%, 99.1% and 88.3%, a recall rate of 94.30%, 99.2% and 91.7% with an F1 score of 92.9%, 99.15% and 89.6% respectively.
+AU  - Jain, Meenal
+AU  - Kaur, Gagandeep
+AU  - Saxena, Vikas
+DO  - https://doi.org/10.1016/j.eswa.2022.116510
+KW  - Anomaly detection
+KW  - Clustering
+KW  - Concept Drift
+KW  - K-Means
+KW  - SVM
+PY  - 2022
+SP  - 116510
+EP  - 116510
+TI  - A K-Means clustering and SVM based hybrid concept drift detection technique for network anomaly detection
+T2  - Expert Systems with Applications
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417422000112
+VL  - 193
+ER  -
+TY  - JOUR
+AB  - Machine-learning (ML) methods have gained prominence in the quantitative sciences. However, there are many known methodological pitfalls, including data leakage, in ML-based science. We systematically investigate reproducibility issues in ML-based science. Through a survey of literature in fields that have adopted ML methods, we find 17 fields where leakage has been found, collectively affecting 294 papers and, in some cases, leading to wildly overoptimistic conclusions. Based on our survey, we introduce a detailed taxonomy of eight types of leakage, ranging from textbook errors to open research problems. We propose that researchers test for each type of leakage by filling out model info sheets, which we introduce. Finally, we conduct a reproducibility study of civil war prediction, where complex ML models are believed to vastly outperform traditional statistical models such as logistic regression (LR). When the errors are corrected, complex ML models do not perform substantively better than decades-old LR models.
+AU  - Kapoor, Sayash
+AU  - Narayanan, Arvind
+DA  - 2023/9//
+DO  - 10.1016/j.patter.2023.100804
+IS  - 9
+PB  - Elsevier
+PY  - 2023
+TI  - Leakage and the reproducibility crisis in machine-learning-based science
+T2  - Patterns
+UR  - https://doi.org/10.1016/j.patter.2023.100804
+VL  - 4
+ER  -
+TY  - JOUR
+AU  - Davies, D L
+AU  - Bouldin, D W
+DO  - 10.1109/TPAMI.1979.4766909
+IS  - 2
+PY  - 1979
+SP  - 224
+EP  - 227
+TI  - A Cluster Separation Measure
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - PAMI-1
+ER  -
+TY  - JOUR
+AB  - Thesupport-vector network is a new learning machine for two-group classification problems. The machine conceptually implements the following idea: input vectors are non-linearly mapped to a very high-dimension feature space. In this feature space a linear decision surface is constructed. Special properties of the decision surface ensures high generalization ability of the learning machine. The idea behind the support-vector network was previously implemented for the restricted case where the training data can be separated without errors. We here extend this result to non-separable training data.
+AU  - Cortes, Corinna
+AU  - Vapnik, Vladimir
+DO  - 10.1007/BF00994018
+IS  - 3
+PY  - 1995
+SP  - 273
+EP  - 297
+TI  - Support-vector networks
+T2  - Machine Learning
+UR  - https://doi.org/10.1007/BF00994018
+VL  - 20
+ER  -
